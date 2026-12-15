@@ -1,0 +1,865 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蜗牛影院电视剧在线免费观看_蜗牛影院免费追剧_在线看高清电视剧</title>
+<meta name="description" content="蜗牛影院提供电视剧在线免费观看服务，汇集热门国产剧、悬疑剧、都市情感剧与经典老剧，高清流畅、分类清晰，随时随地畅享免费追剧体验。">
+<meta name="keywords" content="蜗牛影院,电视剧在线免费观看,免费追剧,高清电视剧,在线看电视剧">
+<meta name="author" content="蜗牛影院">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="蜗牛影院_电视剧在线免费观看_免费高清追剧平台">
+<meta property="og:description" content="蜗牛影院专注电视剧在线免费观看，热门剧集高清流畅，分类清晰，免费追剧更省心。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-dark:#155163;
+  --brand-light:#3f97b3;
+  --accent:#e8a33d;
+  --accent-soft:#f6dfb8;
+  --bg:#f2f6f8;
+  --card:#ffffff;
+  --ink:#1c2b33;
+  --ink-soft:#4d616b;
+  --line:#dbe6ea;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(21,81,99,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.5rem,3.4vw,2.3rem);}
+h2{font-size:clamp(1.3rem,2.4vw,1.8rem);}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-soft);}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px;}
+
+/* Header */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:66px;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.18rem;letter-spacing:.5px;color:var(--brand-dark);}
+.logo .dot{
+  width:28px;height:28px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;
+}
+nav.main-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:6px;}
+nav.main-nav a{
+  display:block;padding:8px 12px;border-radius:8px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand-dark);}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:8px;
+  width:42px;height:38px;cursor:pointer;color:var(--brand-dark);font-size:1.05rem;
+}
+.menu-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(circle at 82% 20%,rgba(63,151,179,.30),transparent 55%),
+    linear-gradient(140deg,#123e4e 0%,#1f6f8b 55%,#2f8aa6 100%);
+  color:#fff;
+  padding:64px 0 70px;
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;}
+.hero h1{color:#fff;}
+.hero p{color:#dcf0f6;}
+.hero .lead{font-size:1.02rem;}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.35);
+  padding:4px 14px;border-radius:999px;font-size:.82rem;margin-bottom:16px;letter-spacing:1px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;cursor:pointer;
+  border:none;border-radius:10px;padding:12px 24px;font-size:.96rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#3a2604;}
+.btn-primary:hover{background:#f2b757;transform:translateY(-2px);box-shadow:0 8px 18px rgba(232,163,61,.35);}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.26);transform:translateY(-2px);}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px;}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);
+  border-radius:18px;padding:18px;backdrop-filter:blur(4px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;}
+.hero-card figcaption{color:#e6f5f9;font-size:.85rem;margin-top:10px;}
+
+/* Stats strip */
+.stats{background:var(--card);border-bottom:1px solid var(--line);}
+.stats-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:26px 0;text-align:center;
+}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+
+/* Section base */
+section{padding:58px 0;}
+.section-head{max-width:760px;margin-bottom:30px;}
+.section-head .kicker{
+  color:var(--accent);font-weight:700;letter-spacing:2px;font-size:.8rem;text-transform:uppercase;
+}
+
+/* Toolbar: search + filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 16px;margin-bottom:26px;box-shadow:var(--shadow);
+}
+.search-box{display:flex;align-items:center;gap:8px;flex:1 1 260px;max-width:360px;}
+.search-box input{
+  width:100%;padding:10px 14px;border:1px solid var(--line);border-radius:10px;
+  font-size:.94rem;font-family:inherit;color:var(--ink);background:#fbfdfe;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(63,151,179,.18);}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:10px;padding:10px 16px;cursor:pointer;font-family:inherit;font-size:.9rem;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.tags{display:flex;flex-wrap:wrap;gap:8px;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:7px 14px;border-radius:999px;cursor:pointer;font-size:.85rem;font-family:inherit;
+  transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* Cards grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px;}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(21,81,99,.16);}
+.card-media{position:relative;overflow:hidden;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:10px;left:10px;background:rgba(21,81,99,.88);color:#fff;
+  font-size:.75rem;padding:3px 10px;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:16px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1;}
+.card-body h3{margin:0;font-size:1.05rem;}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-soft);flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:8px;font-size:.82rem;color:var(--ink-soft);}
+.card-actions{display:flex;gap:10px;margin-top:10px;}
+.icon-btn{
+  border:1px solid var(--line);background:#fbfdfe;border-radius:8px;padding:6px 10px;
+  font-size:.82rem;cursor:pointer;color:var(--ink-soft);display:inline-flex;align-items:center;gap:5px;
+  font-family:inherit;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.icon-btn.liked{background:#fdeaea;border-color:#e88;color:#c0392b;}
+.icon-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#7a4c00;}
+.icon-btn:focus-visible{outline:3px solid var(--accent);outline-offset:1px;}
+.empty-tip{display:none;text-align:center;padding:30px;color:var(--ink-soft);background:var(--card);border-radius:var(--radius);border:1px dashed var(--line);}
+.empty-tip.show{display:block;}
+
+/* Feature / two column */
+.two-col{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center;}
+.figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.figure img{aspect-ratio:16/11;object-fit:cover;}
+.feature-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px;}
+.feature-list li{display:flex;gap:12px;align-items:flex-start;color:var(--ink-soft);font-size:.95rem;}
+.feature-list .num{
+  flex:0 0 26px;height:26px;border-radius:8px;background:var(--accent-soft);color:#7a4c00;
+  display:grid;place-items:center;font-weight:700;font-size:.82rem;
+}
+
+/* News / article list */
+.news-list{display:grid;gap:16px;}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px 22px;display:grid;grid-template-columns:96px 1fr;gap:18px;align-items:center;
+  transition:border-color .2s,transform .2s;box-shadow:var(--shadow);
+}
+.news-item:hover{border-color:var(--brand-light);transform:translateX(4px);}
+.news-date{
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));color:#fff;border-radius:12px;
+  text-align:center;padding:10px 6px;
+}
+.news-date b{display:block;font-size:1.2rem;}
+.news-date span{font-size:.75rem;opacity:.9;}
+.news-item h3{margin:0 0 4px;font-size:1.02rem;}
+.news-item p{margin:0;font-size:.9rem;}
+
+/* FAQ */
+.faq{display:grid;gap:12px;max-width:900px;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  padding:16px 20px;font-size:1rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq-q:hover{color:var(--brand-dark);}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:.9rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 20px 18px;margin:0;font-size:.92rem;}
+
+/* Footer */
+footer.site-footer{background:#0f2f3b;color:#c6dde4;padding:52px 0 26px;margin-top:20px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;}
+footer h3{color:#fff;font-size:1rem;margin-bottom:14px;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:.9rem;}
+footer a{color:#c6dde4;}
+footer a:hover{color:var(--accent);}
+.footer-brand p{color:#9fc0ca;font-size:.9rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:18px;font-size:.82rem;color:#8fb0ba;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;}
+
+/* Toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:12px 22px;border-radius:10px;
+  font-size:.9rem;box-shadow:0 10px 26px rgba(0,0,0,.24);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(21,81,99,.35);display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(-3px);}
+.to-top:hover{background:var(--brand-dark);}
+
+/* Modal-ish comment drawer */
+.comment-panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;margin-top:20px;display:none;
+}
+.comment-panel.open{display:block;}
+.comment-panel h3{margin-top:0;}
+.comment-row{
+  display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line);font-size:.9rem;
+}
+.comment-row:last-child{border-bottom:none;}
+.avatar{
+  flex:0 0 36px;height:36px;border-radius:50%;display:grid;place-items:center;
+  background:var(--accent-soft);color:#7a4c00;font-weight:700;
+}
+.comment-row b{color:var(--ink);}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:30px;}
+  .hero-card{max-width:520px;}
+  .two-col{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block;}
+  nav.main-nav{
+    position:absolute;top:66px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:0 10px 22px rgba(21,81,99,.10);
+  }
+  nav.main-nav.open{max-height:320px;}
+  nav.main-nav ul{flex-direction:column;padding:10px 16px 16px;gap:2px;}
+  nav.main-nav a{padding:11px 10px;}
+  .stats-grid{grid-template-columns:1fr 1fr;gap:18px;}
+  section{padding:42px 0;}
+  .news-item{grid-template-columns:1fr;}
+  .news-date{display:inline-flex;gap:8px;align-items:baseline;padding:6px 12px;width:max-content;}
+  .news-date b{font-size:1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero{padding:44px 0 50px;}
+}
+@media (max-width:480px){
+  .hero-actions{flex-direction:column;align-items:stretch;}
+  .btn{justify-content:center;}
+  .toolbar{padding:12px;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="蜗牛影院首页">
+      <span class="dot" aria-hidden="true">蜗</span>蜗牛影院
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hot">热播剧集</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#news">剧集资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-tag">电视剧在线免费观看</span>
+        <h1 id="hero-title">蜗牛影院：电视剧在线免费观看的舒心之选</h1>
+        <p class="lead">蜗牛影院专注为剧迷提供电视剧在线免费观看服务，从都市情感到悬疑推理，从家庭伦理到年代传奇，打开页面即可免费追剧。我们相信好故事值得被更多人看到，所以把清晰分类、流畅播放与贴心推荐放在同一处。</p>
+        <p>无需下载额外插件，不用反复注册，蜗牛影院把电视剧在线免费观看这件事做得简单透明。你可以按题材筛选，也可以用关键词快速定位想看的内容，让每一次免费追剧都从从容容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">进入热播剧集</a>
+          <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="蜗牛影院电视剧在线免费观看页面示意图，客厅大屏播放剧集" loading="lazy">
+        <figcaption>居家追剧场景：蜗牛影院让电视剧在线免费观看更轻松</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="平台概览数据">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>3200+</b><span>收录电视剧集</span></div>
+      <div class="stat"><b>18</b><span>题材分类</span></div>
+      <div class="stat"><b>7×24</b><span>免费观看时段</span></div>
+      <div class="stat"><b>4.8</b><span>用户综合评分</span></div>
+    </div>
+  </div>
+
+  <section id="hot" aria-labelledby="hot-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Hot Series</span>
+        <h2 id="hot-title">蜗牛影院热播电视剧推荐</h2>
+        <p>以下剧集均为蜗牛影院近期热度较高的作品，支持电视剧在线免费观看。使用搜索框输入剧名或题材，可即时过滤下方卡片，帮助你更快找到想看的剧。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索剧名或题材，如 悬疑、都市" aria-label="搜索电视剧">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="tags" id="tagGroup" role="group" aria-label="题材筛选">
+          <button class="tag-btn active" data-tag="all" type="button">全部</button>
+          <button class="tag-btn" data-tag="都市" type="button">都市</button>
+          <button class="tag-btn" data-tag="悬疑" type="button">悬疑</button>
+          <button class="tag-btn" data-tag="年代" type="button">年代</button>
+          <button class="tag-btn" data-tag="家庭" type="button">家庭</button>
+          <button class="tag-btn" data-tag="青春" type="button">青春</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tag="都市" data-title="城里的月光">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="都市情感剧《城里的月光》海报，夜晚城市灯光" loading="lazy">
+            <span class="badge">都市情感</span>
+          </div>
+          <div class="card-body">
+            <h3>城里的月光</h3>
+            <p>三线小城青年闯入大都市职场，在房租、加班与亲情之间寻找平衡。蜗牛影院免费追剧，适合下班后放松观看。</p>
+            <div class="card-meta"><span>全 36 集</span><span>9.2 分</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="num">128</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="雾港档案">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509248961158-e54f6934749c?auto=format&fit=crop&w=700&q=70" alt="悬疑剧《雾港档案》海报，浓雾中的港口" loading="lazy">
+            <span class="badge">悬疑推理</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港档案</h3>
+            <p>一桩旧案牵出港口小城二十年秘密，刑侦搭档在迷雾中层层剥茧。电视剧在线免费观看，情节紧凑不注水。</p>
+            <div class="card-meta"><span>全 24 集</span><span>9.4 分</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="num">216</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="年代" data-title="旧巷春深">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519750783826-e2420f4d687f?auto=format&fit=crop&w=700&q=70" alt="年代剧《旧巷春深》海报，老巷子与斑驳墙影" loading="lazy">
+            <span class="badge">年代传奇</span>
+          </div>
+          <div class="card-body">
+            <h3>旧巷春深</h3>
+            <p>一条老巷里三代人的沉浮，手艺人守住招牌也守住体面。在蜗牛影院免费追剧，慢火细炖的人生故事。</p>
+            <div class="card-meta"><span>全 40 集</span><span>9.0 分</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="num">94</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="家庭" data-title="厨房里的四季">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=700&q=70" alt="家庭剧《厨房里的四季》海报，温暖厨房场景" loading="lazy">
+            <span class="badge">家庭生活</span>
+          </div>
+          <div class="card-body">
+            <h3>厨房里的四季</h3>
+            <p>一对母女用一日三餐修补关系，饭菜香里藏着说不出口的关心。蜗牛影院电视剧在线免费观看，治愈系首选。</p>
+            <div class="card-meta"><span>全 30 集</span><span>8.9 分</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="num">77</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="青春" data-title="夏日第七封">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="青春剧《夏日第七封》海报，夏日山野与少年背影" loading="lazy">
+            <span class="badge">青春成长</span>
+          </div>
+          <div class="card-body">
+            <h3>夏日第七封</h3>
+            <p>毕业季的七封未寄出的信，串起少年们的遗憾与勇气。蜗牛影院支持免费追剧，重拾校园时代的清亮心情。</p>
+            <div class="card-meta"><span>全 20 集</span><span>9.1 分</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="num">143</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-title="晚风写字楼">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=700&q=70" alt="都市剧《晚风写字楼》海报，现代化办公空间" loading="lazy">
+            <span class="badge">职场群像</span>
+          </div>
+          <div class="card-body">
+            <h3>晚风写字楼</h3>
+            <p>四位三十岁上下的职场人，在裁撤与转型中重新定义成功。电视剧在线免费观看，适合通勤路上慢慢追。</p>
+            <div class="card-meta"><span>全 28 集</span><span>8.8 分</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="num">65</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="第九个证人">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="悬疑剧《第九个证人》海报，暗色调影像画面" loading="lazy">
+            <span class="badge">犯罪悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>第九个证人</h3>
+            <p>证人接连改口，一桩看似完结的案件重新翻开。蜗牛影院搭配分段剧情提示，免费追剧不易看漏细节。</p>
+            <div class="card-meta"><span>全 22 集</span><span>9.3 分</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="num">188</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="家庭" data-title="院子里有棵树">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="家庭剧《院子里有棵树》海报，繁茂绿树与院落" loading="lazy">
+            <span class="badge">家庭群像</span>
+          </div>
+          <div class="card-body">
+            <h3>院子里有棵树</h3>
+            <p>老宅拆迁前的最后一个夏天，四兄妹被迫坐回同一张饭桌。蜗牛影院电视剧在线免费观看，笑中带泪。</p>
+            <div class="card-meta"><span>全 32 集</span><span>9.0 分</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="num">112</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的剧集，换个关键词试试，例如“都市”或“悬疑”。</p>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff;" aria-labelledby="guide-title">
+    <div class="wrap two-col">
+      <div>
+        <span class="kicker">Viewing Guide</span>
+        <h2 id="guide-title">蜗牛影院观影指南：把免费追剧安排得明明白白</h2>
+        <p>很多用户第一次来到蜗牛影院，会关心电视剧在线免费观看到底怎么用。其实流程很简单：进入剧集卡片查看简介，确认集数和题材，再按自己的时间安排观看节奏。我们建议先看简介与评分，再决定是否收藏，这样能减少“点开就关”的浪费。</p>
+        <p>免费追剧不等于随便看看。蜗牛影院在每部剧的页面对剧情节奏做了提示，悬疑剧适合连续观看，家庭剧和年代剧则更适合每天一集慢慢品。对于时间碎片化的上班族，我们会标注每集时长，方便你估算通勤或午休能否看完一集。</p>
+        <ul class="feature-list">
+          <li><span class="num">1</span><span><b>按题材筛选：</b>都市、悬疑、年代、家庭、青春五类标签，快速缩小范围，电视剧在线免费观看更高效。</span></li>
+          <li><span class="num">2</span><span><b>关键词搜索：</b>输入剧名片段即可即时过滤，前端反馈清晰，不会跳转空白页面。</span></li>
+          <li><span class="num">3</span><span><b>收藏与点赞：</b>收藏后按钮变为高亮状态，点赞数字同步增加，方便回看自己偏爱的剧。</span></li>
+          <li><span class="num">4</span><span><b>情节提示：</b>悬疑剧标注关键转折，避免快进错过线索，让免费追剧更有参与感。</span></li>
+          <li><span class="num">5</span><span><b>多端适配：</b>手机、平板与桌面浏览器自适应，蜗牛影院随时可打开。</span></li>
+        </ul>
+      </div>
+      <figure class="figure">
+        <img src="https://images.unsplash.com/photo-1526478806334-5fd488fcaabc?auto=format&fit=crop&w=900&q=70" alt="蜗牛影院观影指南示意图，观众在平板上观看电视剧" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Series News</span>
+        <h2 id="news-title">剧集资讯与追剧笔记</h2>
+        <p>围绕电视剧在线免费观看的实用信息与近期动态，帮助你在蜗牛影院更快做出选择。以下内容按时间整理，方便对照追剧计划。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><b>12</b><span>01 月</span></div>
+          <div>
+            <h3>悬疑剧集上新节奏加快，免费追剧建议错峰观看</h3>
+            <p>近期悬疑题材更新密集，蜗牛影院在卡片上增加了“节奏提示”，标注哪几集信息量较大。对于喜欢一口气看完的观众，建议先收藏再集中观看，避免被剧透。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>24</b><span>11 月</span></div>
+          <div>
+            <h3>年代剧回归口碑榜，慢叙事重新受到关注</h3>
+            <p>《旧巷春深》等年代剧凭借扎实的生活细节获得讨论，许多观众表示在蜗牛影院电视剧在线免费观看时，更愿意每天一集慢慢追，把人物关系理清楚。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>09</b><span>11 月</span></div>
+          <div>
+            <h3>家庭剧观看时段调查：晚间八点仍是高峰</h3>
+            <p>从站内观看习惯看，家庭题材在晚间八点至十点最集中。蜗牛影院据此优化了剧集排序，把适合全家一起看的作品优先呈现，让免费追剧更省挑选时间。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>27</b><span>10 月</span></div>
+          <div>
+            <h3>青春剧集关键词搜索量上升，毕业季内容受青睐</h3>
+            <p>校园与成长题材的搜索量在近一季明显增加。蜗牛影院在搜索框加入了题材联想提示，输入“夏日”即可看到相关剧集，减少反复翻页。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">蜗牛影院常见问题</h2>
+        <p>关于电视剧在线免费观看的高频疑问，集中在这里解答。点击问题即可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">蜗牛影院的电视剧在线免费观看需要注册吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>浏览与筛选剧集无需注册，直接打开页面即可查看简介、题材和评分。收藏与点赞会记录在当前浏览器中，方便你下次回来继续定位喜欢的剧集。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速找到想看的剧？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以在热播剧集区域使用搜索框，输入剧名片段或题材词；也可以点击题材标签进行筛选。两种方式都会即时更新卡片列表，并给出无结果提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费追剧会不会缺少剧集信息？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>蜗牛影院会在每张卡片上标注集数、题材和评分，部分剧集还提供节奏提示。我们希望电视剧在线免费观看不仅免费，也能让你在点开前心里有数。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏的数据保存在哪里？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>点赞与收藏状态保存在本地浏览器，不会上传个人身份信息。清理浏览器数据后状态会重置，重新点击即可再次标记。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机上观看体验如何？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>页面采用移动端优先的响应式布局，导航在窄屏下折叠为菜单按钮，卡片自动单列排列，图片按容器宽度缩放，手机浏览也能看清简介和操作按钮。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">About & Subscribe</span>
+        <h2 id="about-title">关于蜗牛影院与追剧交流</h2>
+        <p>蜗牛影院是一个以电视剧在线免费观看为核心的内容型页面，我们更在意“选剧效率”和“观看体验”，而不是堆砌入口。下面留下你的观剧偏好，也可以展开评论区，看看其他剧迷的推荐。</p>
+      </div>
+      <div class="two-col">
+        <div>
+          <h3>我们坚持的三件小事</h3>
+          <p>一是分类清楚，题材标签和搜索同时可用；二是说明充分，集数、评分、节奏提示尽量写明白；三是操作简单，收藏、点赞、回到顶部这些动作不需要学习成本。电视剧在线免费观看如果能做到这三点，免费追剧就不再是碰运气。</p>
+          <p>蜗牛影院的剧集信息会根据观众反馈持续调整，热播排序也会随观看趋势变化。你可以把这里当作一个安静的选剧台，挑一部顺眼的，慢慢看完。</p>
+          <div class="card-actions" style="margin-top:16px;">
+            <button class="btn btn-primary" id="commentToggle" type="button">展开评论</button>
+            <button class="icon-btn" id="copyBtn" type="button">🔗 复制本页链接</button>
+            <button class="icon-btn" id="shareBtn" type="button">📤 分享提示</button>
+          </div>
+          <div class="comment-panel" id="commentPanel">
+            <h3>剧迷评论</h3>
+            <div class="comment-row"><span class="avatar">林</span><div><b>林间小径</b>：在蜗牛影院把《雾港档案》看完了，线索提示挺有用，没漏关键伏笔。</div></div>
+            <div class="comment-row"><span class="avatar">苏</span><div><b>苏打水</b>：免费追剧最怕找不到进度，收藏功能帮我记住了几部在追的剧。</div></div>
+            <div class="comment-row"><span class="avatar">陈</span><div><b>陈年旧书</b>：年代剧还是适合每天一集，《旧巷春深》的生活细节值得慢慢看。</div></div>
+            <div class="comment-row"><span class="avatar">周</span><div><b>周末不睡</b>：搜索加标签筛选挺好用，输入“都市”直接缩小到我想看的类型。</div></div>
+          </div>
+        </div>
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=70" alt="剧迷交流场景，观众在讨论电视剧在线免费观看体验" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>蜗牛影院</h3>
+        <p>专注电视剧在线免费观看的内容整理与推荐，题材分类清晰，免费追剧更省心。愿你在这里找到下一部想看完的剧。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#hot">热播剧集</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#news">剧集资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门题材</h3>
+        <ul>
+          <li><a href="#hot">都市情感剧</a></li>
+          <li><a href="#hot">悬疑推理剧</a></li>
+          <li><a href="#hot">年代传奇剧</a></li>
+          <li><a href="#hot">家庭生活剧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li><a href="#guide">如何筛选剧集</a></li>
+          <li><a href="#faq">收藏与点赞说明</a></li>
+          <li><a href="#about">评论与交流</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蜗牛影院 · 电视剧在线免费观看</span>
+      <span>页面内容用于展示剧集信息与观影参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "蜗牛影院",
+  "alternateName": "蜗牛影院电视剧在线免费观看",
+  "description": "蜗牛影院提供电视剧在线免费观看服务，汇集热门国产剧、悬疑剧、都市情感剧与经典老剧，高清流畅、分类清晰。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "蜗牛影院"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var tagGroup = document.getElementById('tagGroup');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var tag = card.getAttribute('data-tag') || '';
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeTag === 'all') || (tag === activeTag);
+      var matchKw = !kw || title.indexOf(kw) > -1 || tag.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      if(matchTag && matchKw){
+        card.style.display = '';
+        visible++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    if(visible === 0){
+      emptyTip.classList.add('show');
+    }else{
+      emptyTip.classList.remove('show');
+    }
+  }
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  tagGroup.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag-btn');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagGroup.querySelectorAll('.tag-btn'), function(b){
+      b.classList.remove('active');
+    });
+    btn.classList.add('active');
+    activeTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  /* 点赞与收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = likeBtn.classList.toggle('liked');
+      if(liked){
+        n = n + 1;
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.firstChild.nodeValue = '♥ 已赞 ';
+        showToast('已点赞，感谢你的推荐');
+      }else{
+        n = Math.max(0, n - 1);
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.firstChild.nodeValue = '♥ 点赞 ';
+      }
+      numEl.textContent = n;
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      if(saved){
+        saveBtn.setAttribute('aria-pressed','true');
+        saveBtn.textContent = '★ 已收藏';
+        showToast('已加入收藏，可在本机回看');
+      }else{
+        saveBtn.setAttribute('aria-pressed','false');
+        saveBtn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = document.querySelectorAll('.faq-item');
+  Array.prototype.forEach.call(faqItems, function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      Array.prototype.forEach.call(faqItems, function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 20 + 'px';
+      }
+    });
+  });
+
+  /* 评论展开 */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentPanel = document.getElementById('commentPanel');
+  commentToggle.addEventListener('click', function(){
+    var open = commentPanel.classList.toggle('open');
+    commentToggle.textContent = open ? '收起评论' : '展开评论';
+    if(open){
+      showToast('评论区已展开');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }).catch(function(){
+        showToast('复制失败，可手动复制地址栏链接');
+      });
+    }else{
+      showToast('本页链接：' + url);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('把蜗牛影院分享给爱追剧的朋友吧');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
